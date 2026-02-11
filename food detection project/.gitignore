@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.sqlite3
+
+# Model files
+*.pth
+*.pt
+
+# Dataset
+split_data/
+
+# Upload folders
+static/uploads/
+static/processed/
+
+# Virtual environment
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
